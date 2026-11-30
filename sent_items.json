@@ -27,7 +27,7 @@
     "title": "Journalism & Women Symposium (JAWS) Health Journalism Fellowship 2027 ($4,000 stipend)",
     "deadline": "2026-12-07",
     "first_seen": "2026-11-18T18:57:19.936651+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/11/18/healthy-futures-mastercard-scholarship-2027": {
     "title": "Healthy Futures Mastercard Scholarship 2027",
@@ -1419,7 +1419,7 @@
     "title": "ENGYRO Research Proposal Competition 2027",
     "deadline": "2026-12-07",
     "first_seen": "2026-11-26T08:31:40.484410+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/11/26/google-for-startups-accelerator-sovereign-ai-2027": {
     "title": "Google for Startups Accelerator: Sovereign AI 2027",
@@ -1545,7 +1545,7 @@
     "title": "The Diamond Trust Bank (DTB) Graduate Management Trainee Program 2027 for young Kenyan graduates.",
     "deadline": "2026-12-07",
     "first_seen": "2026-11-27T21:26:01.918466+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://hackfinity27.devfolio.co": {
     "title": "Hackfinity27",
@@ -1611,6 +1611,12 @@
     "title": "The Mono Fellowship Programme 2027 for early-career Nigerian professionals (Monthly stipend available)",
     "deadline": "2026-12-30",
     "first_seen": "2026-11-29T20:39:42.765532+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/ista-fully-funded-phd-program-austria": {
+    "title": "Fully Funded PhD Program at Institute of Science and Technology Austria (ISTA)",
+    "deadline": null,
+    "first_seen": "2026-11-30T08:37:40.978641+00:00",
     "reminder_sent": false
   }
 }
