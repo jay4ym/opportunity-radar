@@ -921,7 +921,7 @@
     "title": "The NIVEA CONNECT 2026 Gen Z Research Grants program for researchers worldwide (€30,000 grant)",
     "deadline": "2026-12-11",
     "first_seen": "2026-11-19T20:45:38.310667+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-cambridge-africa-climate-collaborative-research-fund-2026-2027-for-african-researchers": {
     "title": "The Cambridge Africa Climate Collaborative Research Fund 2026/2027 for African Researchers.",
@@ -981,7 +981,7 @@
     "title": "NIVEA CONNECT Gen Z Research Grant Program 2026 (up to €30,000)",
     "deadline": "2026-12-11",
     "first_seen": "2026-11-20T20:29:36.511768+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/11/20/funza-lushaka-bursary-scheme-2027": {
     "title": "Funza Lushaka Bursary Scheme 2027 for Students in South Africa",
@@ -1431,7 +1431,7 @@
     "title": "Friends of Pakistan Fellowship 2027 (Funded)",
     "deadline": "2026-12-11",
     "first_seen": "2026-11-26T21:41:21.829198+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-jica-bcg-ninja-innovation-bridge-program-2027-for-growth-stage-startups": {
     "title": "The JICA-BCG NINJA Innovation Bridge Program 2027 for growth-stage startups in Kenya and Nigeria (USD 50,000 in funding)",
@@ -1485,7 +1485,7 @@
     "title": "EU–India Young Leaders Exchange Programme 2026–2027 (Funded)",
     "deadline": "2026-12-11",
     "first_seen": "2026-11-27T21:26:00.016520+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/11/27/queen-elizabeth-commonwealth-scholarships-2027": {
     "title": "Queen Elizabeth Commonwealth Scholarships 2027 (Fully-funded)",
@@ -1833,6 +1833,144 @@
     "title": "The Sundry Foods Restaurant Management Trainee Program 2026 for young Nigerian graduates.",
     "deadline": "2026-12-31",
     "first_seen": "2026-12-02T02:55:03.044024+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors": {
+    "title": "23 Job Opportunities Across Various Sectors Currently Open  – December 3, 2026",
+    "deadline": null,
+    "first_seen": "2026-12-04T08:00:43.094337+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/03/will-ai-take-all-our-jobs-by-2050-heres-what-the-future-of-work-may-really-look-like": {
+    "title": "Will AI Take All Our Jobs by 2050? Here’s What the Future of Work May Really Look Like",
+    "deadline": null,
+    "first_seen": "2026-12-04T08:00:43.256847+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/03/how-to-improve-your-appearance-and-present-yourself-with-more-confidence": {
+    "title": "How to Improve Your Appearance and Present Yourself With More Confidence",
+    "deadline": null,
+    "first_seen": "2026-12-04T08:00:43.410931+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/03/arctic-youth-dialogue-2027": {
+    "title": "Call for Participants: Arctic Youth Dialogue 2027",
+    "deadline": "2026-12-08",
+    "first_seen": "2026-12-04T08:00:43.596804+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/03/100-global-scholarships-grants-fellowships-travel-more-closing-soon-december-3-2026": {
+    "title": "100 Global Scholarships, Grants, Fellowships, Travel & More Closing Soon – December 3, 2026",
+    "deadline": null,
+    "first_seen": "2026-12-04T08:00:43.759760+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/03/rick-hansen-foundation-youth-leadership-summit-2027": {
+    "title": "Rick Hansen Foundation Youth Leadership Summit 2027 (Funded)",
+    "deadline": "2027-01-15",
+    "first_seen": "2026-12-04T08:00:43.897119+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/03/aws-re-start-cloud-programme-2027": {
+    "title": "AWS re/Start Cloud Programme 2027 (Fully-funded)",
+    "deadline": "2026-12-31",
+    "first_seen": "2026-12-04T08:00:44.041398+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/03/jsps-unu-postdoctoral-fellowship-programme-2027": {
+    "title": "JSPS–UNU Postdoctoral Fellowship Programme 2027 (Funded)",
+    "deadline": "2027-01-31",
+    "first_seen": "2026-12-04T08:00:44.177057+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/03/world-press-institute-fellowships-2027": {
+    "title": "World Press Institute (WPI) Fellowships 2027 (Funded)",
+    "deadline": "2027-02-15",
+    "first_seen": "2026-12-04T08:00:44.317617+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/03/svri-early-career-research-fellowships-2027-funded": {
+    "title": "SVRI Early Career Research Fellowships 2027 (Funded)",
+    "deadline": "2027-01-15",
+    "first_seen": "2026-12-04T08:00:44.473502+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-qualcomm-make-in-africa-startup-mentorship-program-2027": {
+    "title": "The Qualcomm® Make in Africa Startup Mentorship Program 2027 for early-stage startups (Equity-Free Support plus $5,000 Stipend)",
+    "deadline": "2027-01-24",
+    "first_seen": "2026-12-04T08:00:44.661912+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-american-university-of-beirut-aub-mastercard-foundation-scholars-program-2027-2028": {
+    "title": "The American University of Beirut (AUB) Mastercard Foundation Scholars Program 2027/2028 for Master’s and PhD study (Fully Funded)",
+    "deadline": "2027-05-17",
+    "first_seen": "2026-12-04T08:00:44.792071+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/u-s-department-of-state-global-undergraduate-exchange-program-2027-2028-global-ugrad": {
+    "title": "U.S. Department of State Global Undergraduate Exchange Program 2027/2028 (Global UGRAD) for Study in the United States (Fully Funded)",
+    "deadline": "2027-01-11",
+    "first_seen": "2026-12-04T08:00:44.918761+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-africa-finance-corporation-afc-2027-summer-internship-programme": {
+    "title": "The Africa Finance Corporation (AFC) 2027 Summer Internship Programme for young Africans (Fully Funded)",
+    "deadline": "2026-12-18",
+    "first_seen": "2026-12-04T08:00:45.054377+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/bayer-foundation-women-empowerment-award-2027": {
+    "title": "Bayer Foundation Women Empowerment Award 2027 for Female Entrepreneurs (25,000 Euro Cash Prize and Sponsored Trip to Berlin, Germany)",
+    "deadline": "2027-01-25",
+    "first_seen": "2026-12-04T08:00:45.216052+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/if-design-student-award-2027": {
+    "title": "iF Design Student Award 2027 for students worldwide (EUR 50,000 in Prize Money)",
+    "deadline": "2027-02-03",
+    "first_seen": "2026-12-04T08:00:45.361936+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/nlng-undergraduate-scholarship-award-2026-2027-for-young-nigerian-students": {
+    "title": "NLNG Undergraduate Scholarship Award 2026/2027 for young Nigerian students",
+    "deadline": "2026-12-31",
+    "first_seen": "2026-12-04T08:00:45.507031+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/2027-lvmh-prize-for-young-fashion-designers-and-graduates": {
+    "title": "2027 LVMH Prize for Young Fashion Designers and Graduates (300,000 Euro Prize)",
+    "deadline": "2027-04-04",
+    "first_seen": "2026-12-04T08:00:45.665113+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/world-press-institute-fellowship-program-2027": {
+    "title": "World Press Institute Fellowship Program 2027 for Journalists worldwide (Fully Funded to the United States)",
+    "deadline": "2027-02-15",
+    "first_seen": "2026-12-04T08:00:45.807832+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/ishr-human-rights-defenders-advocacy-programme-2027": {
+    "title": "ISHR Human Rights Defenders Advocacy Programme 2027 for Human Rights Defenders (Scholarships Available)",
+    "deadline": "2027-01-12",
+    "first_seen": "2026-12-04T08:00:45.952883+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/bocconi-university-phd-fellowships": {
+    "title": "Bocconi University PhD Fellowships for International Students",
+    "deadline": null,
+    "first_seen": "2026-12-04T08:00:46.175719+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/international-undergraduate-scholarships-at-york-university": {
+    "title": "York University International Student Scholarships",
+    "deadline": null,
+    "first_seen": "2026-12-04T08:00:46.331553+00:00",
+    "reminder_sent": false
+  },
+  "https://ctf-cicada26.devfolio.co": {
+    "title": "CTF CICADA 2026",
+    "deadline": null,
+    "first_seen": "2026-12-04T08:00:46.582036+00:00",
     "reminder_sent": false
   }
 }
