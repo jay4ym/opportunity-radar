@@ -3,7 +3,7 @@
     "title": "NextGen Service Summer Policy Academy (SPA) 2027 (Fully-funded)",
     "deadline": "2026-12-15",
     "first_seen": "2026-11-18T18:57:19.135031+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/11/18/new-america-fellows-program-class-of-2028": {
     "title": "New America Fellows Program Class of 2028 (up to $30,000)",
@@ -843,7 +843,7 @@
     "title": "Reporters Without Borders (RSF) Berlin Fellowship 2027 (Funded)",
     "deadline": "2026-12-15",
     "first_seen": "2026-11-19T20:45:36.391132+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/11/19/global-citizen-prize-2027-cisco-youth-leadership-award": {
     "title": "Global Citizen Prize: 2027 Cisco Youth Leadership Award ($250,000 prize)",
@@ -885,7 +885,7 @@
     "title": "World Agriculture Forum (WAF) Global Internship Program 2027",
     "deadline": "2026-12-15",
     "first_seen": "2026-11-19T20:45:37.415472+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/11/19/morris-b-abram-fellowship-2027-2028": {
     "title": "Morris B. Abram Fellowship 2027-2028",
@@ -909,7 +909,7 @@
     "title": "The Reporters Without Borders (RSF) Berlin Fellowship 2027 for journalists worldwide (Fully Funded to Berlin, Germany)",
     "deadline": "2026-12-15",
     "first_seen": "2026-11-19T20:45:38.037638+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-taz-panter-foundation-rest-resilience-fellowship-2027-for-journalists-worldwide": {
     "title": "The taz Panter Foundation Rest & Resilience Fellowship 2027 for journalists worldwide (Fully Funded to Berlin, Germany)",
@@ -1539,7 +1539,7 @@
     "title": "The AI Diffusion Pathways for Agriculture Program 2026/2027 for agritech ventures.",
     "deadline": "2026-12-15",
     "first_seen": "2026-11-27T21:26:01.731525+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-diamond-trust-bank-dtb-graduate-management-trainee-program-2027": {
     "title": "The Diamond Trust Bank (DTB) Graduate Management Trainee Program 2027 for young Kenyan graduates.",
@@ -1575,7 +1575,7 @@
     "title": "AI Diffusion Pathways for Agriculture (AIDPA) 2027",
     "deadline": "2026-12-15",
     "first_seen": "2026-11-28T20:16:00.245068+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-cell-c-emerging-talent-programme-2027-for-young-south-africans": {
     "title": "The  Cell C Emerging Talent Programme 2027 for young South Africans.",
@@ -1761,7 +1761,7 @@
     "title": "AstraZeneca Young Health Programme Scholarships for the AFS Youth Assembly 2027",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-02T02:55:01.112808+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/12/01/nuffield-college-phd-dphil-scholarship-2027-2028": {
     "title": "Nuffield College PhD/DPhil Scholarship in Global Governance and Human Security in the 1990s 2027/2028",
@@ -1809,7 +1809,7 @@
     "title": "The AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships for young Leaders worldwide  (Funded to AFS Youth Assembly in New York, USA and Geneva, Switzerland)",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-02T02:55:02.419931+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-unesco-equatorial-guinea-fellowship-programme-2027-for-young-women-scientists-in-africa": {
     "title": "The UNESCO-Equatorial Guinea Fellowship Programme 2027 for Young Women Scientists in Africa.",
@@ -1983,7 +1983,7 @@
     "title": "International Food Policy Research Institute (IFPRI) Research Fellow 2027",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-04T20:58:16.601126+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/12/04/nlng-undergraduate-scholarship-scheme-2026-2027": {
     "title": "NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027",
@@ -2103,7 +2103,7 @@
     "title": "Sèmè City NEXT IMPACT Program 2027 (up to $7,000)",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-07T08:28:37.252840+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/12/07/4th-rebecca-h-rhodes-african-inclusive-literacy-research-prize-2027": {
     "title": "4th Rebecca H. Rhodes African Inclusive Literacy Research Prize 2027 ($5,000 prize)",
@@ -2127,6 +2127,78 @@
     "title": "WIPO Young Experts Program (YEP) 2027 (Funded)",
     "deadline": "2026-12-17",
     "first_seen": "2026-12-07T08:28:37.939281+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027": {
+    "title": "Cambridge Digital Minds Fellowship 2027 (Funded)",
+    "deadline": "2027-01-31",
+    "first_seen": "2026-12-08T02:14:48.858023+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/07/openai-foundation-fellowship-2027": {
+    "title": "OpenAI Foundation Fellowship 2027",
+    "deadline": "2027-01-06",
+    "first_seen": "2026-12-08T02:14:48.988554+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-university-of-nottingham-developing-solutions-masters-scholarships-2027-2028": {
+    "title": "The University of Nottingham Developing Solutions Master’s Scholarships 2027/2028 for Study in the United Kingdom. (50% or 100% Tuition fee scholarships).",
+    "deadline": "2027-04-14",
+    "first_seen": "2026-12-08T02:14:49.120027+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-openai-foundation-fellowship-2027-for-ai-engineers": {
+    "title": "The OpenAI Foundation Fellowship 2027 for Artificial Intelligence (AI) Engineers (Two-year paid Fellowship )",
+    "deadline": "2027-01-06",
+    "first_seen": "2026-12-08T02:14:49.247929+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/islamic-development-bank-isdb-undergraduate-masters-phd-scholarship-programme-2027-2028": {
+    "title": "Islamic Development Bank (IsDB) Undergraduate, Masters & PhD Scholarship Programme 2027/2028 (Fully Funded)",
+    "deadline": "2027-01-08",
+    "first_seen": "2026-12-08T02:14:49.379025+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/queen-elizabeth-commonwealth-scholarships": {
+    "title": "Queen Elizabeth Commonwealth Scholarships",
+    "deadline": null,
+    "first_seen": "2026-12-08T02:14:49.516726+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/kaist-undergraduate-scholarships-for-international-students": {
+    "title": "KAIST Undergraduate Scholarships for International Students",
+    "deadline": null,
+    "first_seen": "2026-12-08T02:14:49.643310+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/dtu-tuition-fee-waivers-for-non-eu-students": {
+    "title": "DTU Tuition Fee Waivers for Non-EU/EEA Master’s Students",
+    "deadline": null,
+    "first_seen": "2026-12-08T02:14:49.776800+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/wmf-scholarships-for-developing-country-students": {
+    "title": "Wells Mountain Initiative Scholars Program for Developing Country Students",
+    "deadline": null,
+    "first_seen": "2026-12-08T02:14:49.910521+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/iro-doctoral-scholarships-for-developing-countries": {
+    "title": "KU Leuven Global Minds and PhD Scholarships for Developing Countries",
+    "deadline": null,
+    "first_seen": "2026-12-08T02:14:50.083383+00:00",
+    "reminder_sent": false
+  },
+  "https://thunder-code-season.devfolio.co": {
+    "title": "Thunder Code Season 01",
+    "deadline": null,
+    "first_seen": "2026-12-08T02:14:50.273221+00:00",
+    "reminder_sent": false
+  },
+  "https://hacknorth.devfolio.co": {
+    "title": "HackNorth: Polar Edition",
+    "deadline": null,
+    "first_seen": "2026-12-08T02:14:50.407209+00:00",
     "reminder_sent": false
   }
 }
