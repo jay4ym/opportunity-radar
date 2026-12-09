@@ -39,7 +39,7 @@
     "title": "French-African Foundation Young Leaders Program 2027",
     "deadline": "2026-12-16",
     "first_seen": "2026-11-18T18:57:20.368139+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/11/17/idac-foundation-summer-fellowship-2027": {
     "title": "iDAC Foundation Summer Fellowship 2027 ($6,000 stipend)",
@@ -69,7 +69,7 @@
     "title": "The French-African Foundation Young Leaders Program 2027 for young Africans (Fully Funded to  France)",
     "deadline": "2026-12-16",
     "first_seen": "2026-11-18T18:57:21.409738+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/wethinkcode_-tuition-free-16-month-ai-native-software-engineering-programme-2027": {
     "title": "WeThinkCode_ Tuition-Free 16-month AI-native software engineering programme 2027 for young Africans in South Africa.",
@@ -1245,7 +1245,7 @@
     "title": "Homeland Security and Emergency Management Agency (HSEMA) Internship Program 2027",
     "deadline": "2026-12-16",
     "first_seen": "2026-11-24T22:33:49.807756+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/11/24/7-career-paths-in-human-resources": {
     "title": "7 Career Paths in Human Resources Worth Exploring",
@@ -2247,6 +2247,54 @@
     "title": "The International Monetary Fund (IMF) Research Analyst Program (RAP) 2027 for young professionals",
     "deadline": "2026-12-31",
     "first_seen": "2026-12-08T18:42:16.429687+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/09/imf-research-analyst-program-2027": {
+    "title": "International Monetary Fund Research Analyst Program (RAP) 2027",
+    "deadline": "2026-12-30",
+    "first_seen": "2026-12-09T11:37:56.684792+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/09/young-voices-anthology-2027": {
+    "title": "Call for Submissions for Young Voices Anthology 2027",
+    "deadline": "2028-02-28",
+    "first_seen": "2026-12-09T11:37:56.839358+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/09/synapse-youth-facilitator": {
+    "title": "Apply to be a Synapse Youth Facilitator",
+    "deadline": "2027-01-15",
+    "first_seen": "2026-12-09T11:37:56.996187+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/09/eu-public-affairs-and-communication-intern-2027": {
+    "title": "Society of Audiovisual Authors EU Public Affairs and Communication Internship 2027",
+    "deadline": "2027-01-04",
+    "first_seen": "2026-12-09T11:37:57.145508+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/09/joseph-p-kennedy-jr-foundation-public-policy-fellowship-2027": {
+    "title": "Joseph P. Kennedy, Jr. Foundation Public Policy Fellowship 2027",
+    "deadline": "2027-01-15",
+    "first_seen": "2026-12-09T11:37:57.296969+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/09/un-desa-fellowships-programme-for-technical-cooperation-capacity-building-human-resources-development-2026": {
+    "title": "United Nations DESA Fellowships Programme for Technical Cooperation Capacity Building & Human Resources Development 2026",
+    "deadline": "2027-01-07",
+    "first_seen": "2026-12-09T11:37:57.428909+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/09/king-center-on-global-development-predoctoral-research-fellows-program-2027-2028": {
+    "title": "King Center on Global Development Predoctoral Research Fellows Program 2027-2028",
+    "deadline": "2027-01-04",
+    "first_seen": "2026-12-09T11:37:57.567732+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-unesco-young-voices-anthology-initiative-2027-for-young-writers-and-creators-worldwide": {
+    "title": "The UNESCO Young Voices Anthology initiative 2027 for young writers and creators worldwide.",
+    "deadline": "2027-02-28",
+    "first_seen": "2026-12-09T11:37:57.718658+00:00",
     "reminder_sent": false
   }
 }
