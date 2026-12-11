@@ -63,7 +63,7 @@
     "title": "The Microsoft Datacenter Academy Skilling Bootcamp for Africans and EMEA Learners.",
     "deadline": "2026-12-18",
     "first_seen": "2026-11-18T18:57:21.198150+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-french-african-foundation-young-leaders-program-2027": {
     "title": "The French-African Foundation Young Leaders Program 2027 for young Africans (Fully Funded to  France)",
@@ -849,7 +849,7 @@
     "title": "Global Citizen Prize: 2027 Cisco Youth Leadership Award ($250,000 prize)",
     "deadline": "2026-12-18",
     "first_seen": "2026-11-19T20:45:36.597246+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/11/19/21-hot-jobs-opportunities-currently-open-november-19-2026": {
     "title": "21 Hot Jobs  Opportunities Currently Open  – November 19, 2026",
@@ -897,7 +897,7 @@
     "title": "The Global Citizen Prize: Cisco Youth Leadership Award 2027 for inspiring Youth Leaders (US$250,000 prize)",
     "deadline": "2026-12-18",
     "first_seen": "2026-11-19T20:45:37.729238+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-hiv-science-geneva-2027-media-scholarship-programme-to-cover-hivr4p-2027-and-ias-2027": {
     "title": "The HIV Science Geneva 2027 Media Scholarship Programme to cover HIVR4P 2027 and IAS 2027 in Geneva, Switzerland (Fully Funded)",
@@ -1311,7 +1311,7 @@
     "title": "1776 Reimagined: A Revolution Without the Declaration Essay Competition 2026",
     "deadline": "2026-12-18",
     "first_seen": "2026-11-25T21:48:15.456914+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/11/25/iso-lomso-fellowships-2028": {
     "title": "Iso Lomso Fellowships 2028 (Funded)",
@@ -1821,7 +1821,7 @@
     "title": "The Aspire Coronation Trust Foundation 2027 Grants cycle for nonprofits and social enterprises in Africa",
     "deadline": "2026-12-18",
     "first_seen": "2026-12-02T02:55:02.727001+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-united-nations-economic-commission-for-africa-uneca-senior-fellowship-programme-2026": {
     "title": "The United Nations Economic Commission for Africa (UNECA) Senior Fellowship Programme 2026 for African Professionals (Fully Funded plus USD 8,000 monthly stipend)",
@@ -1917,7 +1917,7 @@
     "title": "The Africa Finance Corporation (AFC) 2027 Summer Internship Programme for young Africans (Fully Funded)",
     "deadline": "2026-12-18",
     "first_seen": "2026-12-04T08:00:45.054377+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/bayer-foundation-women-empowerment-award-2027": {
     "title": "Bayer Foundation Women Empowerment Award 2027 for Female Entrepreneurs (25,000 Euro Cash Prize and Sponsored Trip to Berlin, Germany)",
@@ -2409,6 +2409,66 @@
     "title": "The TWAS-FAPESP Postdoctoral Fellowship Programme 2027 for Developing Countries",
     "deadline": "2027-04-01",
     "first_seen": "2026-12-10T23:00:05.149349+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/11/international-transport-forum-young-researcher-award-2027": {
+    "title": "International Transport Forum Young Researcher Award 2027 (EUR 5,000 prize)",
+    "deadline": "2027-03-01",
+    "first_seen": "2026-12-11T15:20:02.616000+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/11/un-ohchr-third-youth-human-rights-challenge-2026": {
+    "title": "United Nations OHCHR Third Youth Human Rights Challenge 2026",
+    "deadline": "2026-12-31",
+    "first_seen": "2026-12-11T15:20:02.820951+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027": {
+    "title": "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027",
+    "deadline": "2026-12-31",
+    "first_seen": "2026-12-11T15:20:03.035945+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027": {
+    "title": "TechLeaders: Critical Emerging Technologies Exchange 2027 (Fully-funded)",
+    "deadline": "2027-02-02",
+    "first_seen": "2026-12-11T15:20:03.261478+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/11/institute-for-economics-peace-ambassadors-program-2027": {
+    "title": "Institute for Economics & Peace Ambassadors Program 2027",
+    "deadline": null,
+    "first_seen": "2026-12-11T15:20:03.523936+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-create-regional-journalist-resilience-training-program-2027": {
+    "title": "The CREATE Regional Journalist Resilience Training Program 2027 for Southern African Journalists (Fully Funded to Johannesburg, South Africa)",
+    "deadline": "2027-01-31",
+    "first_seen": "2026-12-11T15:20:03.771646+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027": {
+    "title": "The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)",
+    "deadline": "2026-12-22",
+    "first_seen": "2026-12-11T15:20:03.982044+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-petroleum-authority-of-uganda-pau-internship-programme-2027": {
+    "title": "The Petroleum Authority of Uganda (PAU) Internship Programme 2027 for Ugandan University Students.",
+    "deadline": "2026-12-14",
+    "first_seen": "2026-12-11T15:20:04.210867+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-vienna-biocenter-summer-school-2027-talents-for-future-program": {
+    "title": "The Vienna BioCenter Summer School 2027 Talents for Future Program for Young Scientists from Developing Countries (Fully Funded to Vienna, Austria)",
+    "deadline": "2027-01-11",
+    "first_seen": "2026-12-11T15:20:04.442599+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-elevate-africa-fellowship-2027-cohort-iii-for-mid-career-professionals": {
+    "title": "The Elevate Africa Fellowship 2027 (Cohort III) for mid-career professionals.",
+    "deadline": "2027-01-03",
+    "first_seen": "2026-12-11T15:20:04.716993+00:00",
     "reminder_sent": false
   }
 }
