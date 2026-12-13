@@ -1011,7 +1011,7 @@
     "title": "The PPS Foundation’s Bursary Programme 2027 for young South African students.",
     "deadline": "2026-12-20",
     "first_seen": "2026-11-20T20:29:37.160633+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-accountability-lab-east-and-southern-africa-alesa-2027-digital-governance-incubator-program-2027": {
     "title": "The Accountability Lab East and Southern Africa (ALESA) 2027 Digital Governance Incubator Program 2027 for emerging young leaders.",
@@ -1227,7 +1227,7 @@
     "title": "SparkUp Initiative Fellowship 2027",
     "deadline": "2026-12-20",
     "first_seen": "2026-11-24T22:33:49.377558+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/11/24/commonwealth-study-conferences-2027": {
     "title": "Commonwealth Study Conferences 2027",
@@ -1683,7 +1683,7 @@
     "title": "The Smart Africa Markets for All (SAMA) Innovation Café for young African Innovators.",
     "deadline": "2026-12-20",
     "first_seen": "2026-12-01T02:28:30.497909+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-jacobs-foundation-cifar-research-fellowship-2026-for-early-and-mid-career-researchers": {
     "title": "The Jacobs Foundation CIFAR Research Fellowship 2028/2030 for early- and mid-career researchers (CHF 150’000 in funding)",
@@ -2529,6 +2529,18 @@
     "title": "The Olam Agri Graduate Trainee Programme 2027 for young Nigerian graduates.",
     "deadline": null,
     "first_seen": "2026-12-12T09:44:29.694277+00:00",
+    "reminder_sent": false
+  },
+  "https://educathon.devfolio.co": {
+    "title": "EDUC-A-THON '27",
+    "deadline": null,
+    "first_seen": "2026-12-13T04:37:42.829053+00:00",
+    "reminder_sent": false
+  },
+  "https://susegad-sprint-1.devfolio.co": {
+    "title": "Susegad Sprint 2027",
+    "deadline": null,
+    "first_seen": "2026-12-13T04:37:42.997378+00:00",
     "reminder_sent": false
   }
 }
