@@ -2542,5 +2542,29 @@
     "deadline": null,
     "first_seen": "2026-12-13T04:37:42.997378+00:00",
     "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work": {
+    "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
+    "deadline": "2027-01-31",
+    "first_seen": "2026-12-14T14:25:03.124930+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/asean-undergraduate-scholarships-national-university-of-singapore": {
+    "title": "ASEAN Undergraduate Scholarships at National University of Singapore",
+    "deadline": null,
+    "first_seen": "2026-12-14T14:25:03.294880+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/kaist-graduate-scholarships-for-international-students": {
+    "title": "KAIST Graduate Scholarships for International Students",
+    "deadline": null,
+    "first_seen": "2026-12-14T14:25:03.479943+00:00",
+    "reminder_sent": false
+  },
+  "https://hackcelerate27.devfolio.co": {
+    "title": "HackCelerate'27",
+    "deadline": null,
+    "first_seen": "2026-12-14T14:25:03.653757+00:00",
+    "reminder_sent": false
   }
 }
