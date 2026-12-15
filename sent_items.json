@@ -1275,7 +1275,7 @@
     "title": "The Acumen Green RISE East Africa Fellowship 2027 (6-month leadership program) for Green Entrepreneurs (Fully Funded)",
     "deadline": "2026-12-22",
     "first_seen": "2026-11-24T22:33:50.491153+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-kenya-revenue-authority-kra-internship-program-2027": {
     "title": "The Kenya Revenue Authority (KRA) Internship Program 2027 for young Kenyan graduates ( 25,000 Kshs monthly stipend)",
@@ -1353,7 +1353,7 @@
     "title": "Acumen Academy Green RISE East Africa Fellowship 2027 (Fully-funded)",
     "deadline": "2026-12-22",
     "first_seen": "2026-11-25T21:48:16.683910+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/11/25/caine-prize-for-african-writing-2027": {
     "title": "Caine Prize for African Writing 2027 (£10,000 prize)",
@@ -2451,7 +2451,7 @@
     "title": "The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)",
     "deadline": "2026-12-22",
     "first_seen": "2026-12-11T15:20:03.982044+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-petroleum-authority-of-uganda-pau-internship-programme-2027": {
     "title": "The Petroleum Authority of Uganda (PAU) Internship Programme 2027 for Ugandan University Students.",
@@ -2565,6 +2565,114 @@
     "title": "HackCelerate'27",
     "deadline": null,
     "first_seen": "2026-12-14T14:25:03.653757+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/15/21-hot-job-opportunities-currently-open-december-15-2026": {
+    "title": "21 Hot Job Opportunities Currently Open – December 15, 2026",
+    "deadline": null,
+    "first_seen": "2026-12-15T14:05:24.991385+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/15/mit-climate-energy-prize-2027": {
+    "title": "MIT Climate & Energy Prize 2027 ($100,000+ in prize money)",
+    "deadline": "2027-01-04",
+    "first_seen": "2026-12-15T14:05:25.166709+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/15/eth4d-faculty-exchange-visiting-scientist-grant-2027": {
+    "title": "ETH for Development (ETH4D) Faculty Exchange Visiting Scientist Grant 2027 (up to 10,000 CHF)",
+    "deadline": "2027-01-17",
+    "first_seen": "2026-12-15T14:05:25.348654+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/15/canada-fund-for-local-initiatives-sri-lanka-and-maldives-2027": {
+    "title": "Canada Fund for Local Initiatives – Sri Lanka and Maldives 2027",
+    "deadline": "2026-12-24",
+    "first_seen": "2026-12-15T14:05:25.526116+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/15/penn-tnc-sustainability-and-conservation-science-postdoctoral-fellowship-2027": {
+    "title": "Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027 ($70,000 stipend)",
+    "deadline": "2027-01-08",
+    "first_seen": "2026-12-15T14:05:25.702720+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/14/10-fellowship-opportunities-currently-open-december-14-2026": {
+    "title": "10 Fellowship Opportunities Currently Open – December 14, 2026",
+    "deadline": null,
+    "first_seen": "2026-12-15T14:05:25.860273+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/14/how-to-craft-a-compelling-scholarship-application-story": {
+    "title": "How to Craft a Compelling Scholarship Application Story",
+    "deadline": null,
+    "first_seen": "2026-12-15T14:05:26.020352+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/14/building-a-new-business-from-an-idea-to-a-sustainable-enterprise": {
+    "title": "Building a New Business: From an Idea to a Sustainable Enterprise",
+    "deadline": null,
+    "first_seen": "2026-12-15T14:05:26.206214+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/14/prince-claus-fund-seed-award-2027": {
+    "title": "Prince Claus Fund Seed Award 2027 (€5,000 prize)",
+    "deadline": "2027-01-11",
+    "first_seen": "2026-12-15T14:05:26.385362+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/14/eth4d-faculty-exchange-teaching-stay-grants-2027": {
+    "title": "ETH4D Faculty Exchange Teaching Stay Grants 2027 (up to 5,000 CHF)",
+    "deadline": "2027-01-17",
+    "first_seen": "2026-12-15T14:05:26.566819+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-university-of-global-health-equity-ughe-mastercard-foundation-scholars-program-2028": {
+    "title": "The University of Global Health Equity (UGHE) Mastercard Foundation Scholars Program 2028 for African healthcare professionals (Fully Funded)",
+    "deadline": "2027-01-31",
+    "first_seen": "2026-12-15T14:05:26.739612+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-digital-opportunity-trust-dot-rwanda-youth-leadership-program-2027-2028": {
+    "title": "The Digital Opportunity Trust (DOT) Rwanda Youth Leadership Program 2027/2028 for young Rwandans",
+    "deadline": "2026-12-28",
+    "first_seen": "2026-12-15T14:05:26.937724+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security": {
+    "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
+    "deadline": "2027-03-17",
+    "first_seen": "2026-12-15T14:05:27.132525+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/scholarships-in-netherlandsfor-international-students": {
+    "title": "Top 10+ Scholarships in the Netherlands for International Students",
+    "deadline": null,
+    "first_seen": "2026-12-15T14:05:27.297007+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/edinburgh-global-research-scholarships": {
+    "title": "Edinburgh Doctoral College Scholarships",
+    "deadline": null,
+    "first_seen": "2026-12-15T14:05:27.458277+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/scholarships-in-italy-for-international-students-at-bocconi-univiersity": {
+    "title": "Bocconi Graduate Merit Awards for Master of Science Students",
+    "deadline": null,
+    "first_seen": "2026-12-15T14:05:27.629686+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/kth-tuition-fee-waivers-for-non-eu-students": {
+    "title": "KTH Scholarships",
+    "deadline": null,
+    "first_seen": "2026-12-15T14:05:27.819616+00:00",
+    "reminder_sent": false
+  },
+  "https://electrothon-9.devfolio.co": {
+    "title": "Electrothon 9.0",
+    "deadline": null,
+    "first_seen": "2026-12-15T14:05:27.983714+00:00",
     "reminder_sent": false
   }
 }
