@@ -2734,5 +2734,23 @@
     "deadline": null,
     "first_seen": "2026-12-16T08:41:23.330183+00:00",
     "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-ceri-2027-advanced-and-translational-training-att-fellowship-for-early-career-scientists": {
+    "title": "The CERI 2027 Advanced and Translational Training (ATT) Fellowship for early-career scientists (Fully Funded)",
+    "deadline": "2027-02-15",
+    "first_seen": "2026-12-16T21:12:41.018503+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/illinois-wesleyan-university-international-students-scholarships": {
+    "title": "Illinois Wesleyan University International Students Scholarships",
+    "deadline": null,
+    "first_seen": "2026-12-16T21:12:41.302113+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/masters-phd-scholarships-for-international-students-at-canada-manitoba-university": {
+    "title": "University of Manitoba Graduate Fellowships",
+    "deadline": null,
+    "first_seen": "2026-12-16T21:12:41.575847+00:00",
+    "reminder_sent": false
   }
 }
