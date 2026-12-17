@@ -2589,7 +2589,7 @@
     "title": "Canada Fund for Local Initiatives – Sri Lanka and Maldives 2027",
     "deadline": "2026-12-24",
     "first_seen": "2026-12-15T14:05:25.526116+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/12/15/penn-tnc-sustainability-and-conservation-science-postdoctoral-fellowship-2027": {
     "title": "Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027 ($70,000 stipend)",
@@ -2751,6 +2751,36 @@
     "title": "University of Manitoba Graduate Fellowships",
     "deadline": null,
     "first_seen": "2026-12-16T21:12:41.575847+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/17/african-stars-fellowship-2027": {
+    "title": "African STARS Fellowship 2027 – Advanced and Translational Training (Fully-funded)",
+    "deadline": null,
+    "first_seen": "2026-12-17T06:02:31.013181+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/17/atlantic-fellows-for-racial-equity-programme-2027": {
+    "title": "Atlantic Fellows for Racial Equity (AFRE) Programme 2027 (Up to $10,000)",
+    "deadline": "2027-02-01",
+    "first_seen": "2026-12-17T06:02:31.202778+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/17/endowment-fellowship-2027": {
+    "title": "Endowment Fellowship 2027 at the GIGA Institute for Latin American Studies",
+    "deadline": "2027-01-15",
+    "first_seen": "2026-12-17T06:02:31.353998+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/17/vital-voices-visionaries-program-2027": {
+    "title": "Vital Voices (VV) Visionaries Program 2027",
+    "deadline": "2027-01-04",
+    "first_seen": "2026-12-17T06:02:31.509885+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/17/irts-summer-fellowship-program-2027": {
+    "title": "IRTS Summer Fellowship Program 2027 (Funded to NYC)",
+    "deadline": "2027-01-15",
+    "first_seen": "2026-12-17T06:02:31.683688+00:00",
     "reminder_sent": false
   }
 }
