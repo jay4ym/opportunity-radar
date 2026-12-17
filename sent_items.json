@@ -2782,5 +2782,59 @@
     "deadline": "2027-01-15",
     "first_seen": "2026-12-17T06:02:31.683688+00:00",
     "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/17/aim-safety-fellowship-2027": {
+    "title": "AIM Safety Fellowship 2027",
+    "deadline": "2026-12-18",
+    "first_seen": "2026-12-17T13:23:20.345764+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/17/cambridge-amgen-scholars-programme-2027": {
+    "title": "Cambridge Amgen Scholars Programme 2027 (Funded)",
+    "deadline": "2027-02-01",
+    "first_seen": "2026-12-17T13:23:20.549263+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/17/ellen-johnson-sirleaf-center-amujae-initiative-cohort-6": {
+    "title": "Ellen Johnson Sirleaf Center Amujae Initiative Cohort 6",
+    "deadline": "2027-01-15",
+    "first_seen": "2026-12-17T13:23:20.738760+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/17/sara-blakely-next-gen-intensive-2027": {
+    "title": "Sara Blakely Next-Gen Intensive 2027",
+    "deadline": "2026-12-31",
+    "first_seen": "2026-12-17T13:23:21.028767+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/17/global-resilience-partnership-programme-officer": {
+    "title": "Hot Job: Global Resilience Partnership Programme Officer",
+    "deadline": "2026-12-21",
+    "first_seen": "2026-12-17T13:23:21.349534+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-atlantic-fellows-for-racial-equity-afre-programme-2027-for-young-changemakers": {
+    "title": "The Atlantic Fellows for Racial Equity (AFRE) Programme 2027 for young Changemakers ($10,000 in Funding plus Fully Funded in-person convening in Accra, Ghana, and a two-week residency in South Africa)e",
+    "deadline": "2027-02-01",
+    "first_seen": "2026-12-17T13:23:21.878012+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-vital-voices-vv-visionaries-program-2027-for-emerging-women-leaders": {
+    "title": "The Vital Voices (VV) Visionaries Program 2027 for Women Social Impact Leaders Worldwide.",
+    "deadline": "2027-01-04",
+    "first_seen": "2026-12-17T13:23:22.101418+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-ellen-johnson-sirleaf-ejs-center-amujae-initiative-2027-for-emerging-african-women-public-leaders": {
+    "title": "The Ellen Johnson Sirleaf (EJS) Center Amujae Initiative 2027 for Emerging African Women Public Leaders.",
+    "deadline": "2027-01-15",
+    "first_seen": "2026-12-17T13:23:22.356712+00:00",
+    "reminder_sent": false
+  },
+  "https://startup-sengal-2026.devfolio.co": {
+    "title": "Startup Sengal 2027",
+    "deadline": null,
+    "first_seen": "2026-12-17T13:23:22.545506+00:00",
+    "reminder_sent": false
   }
 }
