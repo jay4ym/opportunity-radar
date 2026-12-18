@@ -2836,5 +2836,41 @@
     "deadline": null,
     "first_seen": "2026-12-17T13:23:22.545506+00:00",
     "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027": {
+    "title": "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
+    "deadline": "2027-01-22",
+    "first_seen": "2026-12-18T12:57:05.703977+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/18/wids-scholarship-and-cgai-fellowship-2027": {
+    "title": "WiDS Scholarship and CGAI Fellowship 2027",
+    "deadline": "2026-12-31",
+    "first_seen": "2026-12-18T12:57:05.893832+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/18/unesco-unevoc-global-awards-for-innovation-in-tvet-2027": {
+    "title": "UNESCO-UNEVOC Global Awards for Innovation in TVET 2027",
+    "deadline": "2027-02-28",
+    "first_seen": "2026-12-18T12:57:06.181255+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/18/aila-international-fellowship-2027": {
+    "title": "AILA International Fellowship 2027",
+    "deadline": "2027-01-11",
+    "first_seen": "2026-12-18T12:57:06.346060+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/18/coasted-code-stem-educators-fellowship-2027": {
+    "title": "Coasted Code STEM Educators Fellowship 2027",
+    "deadline": null,
+    "first_seen": "2026-12-18T12:57:06.511745+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027": {
+    "title": "The Cassava Technologies/AISCA Africa AiPreneur Prize 2027 for African AI Entrepreneurs (US$330,000 cash prize)",
+    "deadline": "2027-01-22",
+    "first_seen": "2026-12-18T12:57:06.664321+00:00",
+    "reminder_sent": false
   }
 }
