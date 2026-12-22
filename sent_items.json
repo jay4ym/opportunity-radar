@@ -3022,5 +3022,47 @@
     "deadline": "2027-01-31",
     "first_seen": "2026-12-22T14:16:50.557903+00:00",
     "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-access-bank-entry-level-graduate-trainee-program-eltp-retail-2027": {
+    "title": "The Access Bank Entry-Level Graduate Trainee Program (ELTP Retail)  2027 for young Nigerian graduates.",
+    "deadline": "2026-12-27",
+    "first_seen": "2026-12-22T23:15:42.864010+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/national-treasury-internship-programme-2027": {
+    "title": "The National Treasury Graduate Internship Programme 2027 for Young South African graduates (24 months)",
+    "deadline": "2027-01-15",
+    "first_seen": "2026-12-22T23:15:43.014630+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-uac-chemical-and-allied-products-plc-cap-management-trainee-programme-2027-for-young-nigerian-graduates": {
+    "title": "The UAC Chemical and Allied Products PLC (CAP)  Management Trainee Programme 2027 for young Nigerian graduates.",
+    "deadline": "2027-01-05",
+    "first_seen": "2026-12-22T23:15:43.159442+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-sasol-women-in-mining-incubator-programme-2027-for-south-african-entrepreneurs": {
+    "title": "The Sasol Women In Mining Incubator Programme 2027 for South African Entrepreneurs",
+    "deadline": "2026-12-31",
+    "first_seen": "2026-12-22T23:15:43.320217+00:00",
+    "reminder_sent": false
+  },
+  "https://www.daad-interim.de/de/monitoringtool-de": {
+    "title": "Alternativ finden sie hier weitere Informationen",
+    "deadline": null,
+    "first_seen": "2026-12-22T23:15:43.466098+00:00",
+    "reminder_sent": false
+  },
+  "https://www.daad-interim.de/de/moodle-de": {
+    "title": "hier weitere Informationen.",
+    "deadline": null,
+    "first_seen": "2026-12-22T23:15:43.613337+00:00",
+    "reminder_sent": false
+  },
+  "https://www.bsi.bund.de": {
+    "title": "https://www.bsi.bund.de",
+    "deadline": null,
+    "first_seen": "2026-12-22T23:15:43.773190+00:00",
+    "reminder_sent": false
   }
 }
