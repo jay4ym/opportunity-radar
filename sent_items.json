@@ -3111,7 +3111,7 @@
     "title": "Sasol Women in Mining Incubator Programme 2027",
     "deadline": "2026-12-31",
     "first_seen": "2026-12-24T06:18:59.590528+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/12/24/unesco-prize-for-global-citizenship-education-2027": {
     "title": "UNESCO Prize for Global Citizenship Education 2027 (up to $50,000)",
@@ -3123,6 +3123,12 @@
     "title": "PIN@20 Essay Competition 2027 ($1,500 prize)",
     "deadline": "2027-01-08",
     "first_seen": "2026-12-24T06:18:59.831242+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-aijn-investigative-story-grants-and-mentorship-programme-2027": {
+    "title": "The AIJN Investigative Story Grants and Mentorship Programme 2027 for independent Africa-based media organizations (USD 10,000 grant)",
+    "deadline": "2027-01-25",
+    "first_seen": "2026-12-24T18:53:37.494197+00:00",
     "reminder_sent": false
   }
 }
