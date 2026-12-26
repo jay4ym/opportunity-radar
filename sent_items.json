@@ -3190,5 +3190,17 @@
     "deadline": null,
     "first_seen": "2026-12-26T06:08:23.446630+00:00",
     "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-west-africa-regional-public-health-emergency-management-phem-intermediate-training-program-2027": {
+    "title": "The West Africa Regional Public Health Emergency Management (PHEM) Intermediate Training Program 2027 for mid-career public health professionals.",
+    "deadline": "2027-01-31",
+    "first_seen": "2026-12-26T13:22:26.368117+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-program-2027": {
+    "title": "The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded)",
+    "deadline": "2027-01-31",
+    "first_seen": "2026-12-26T13:22:26.547608+00:00",
+    "reminder_sent": false
   }
 }
