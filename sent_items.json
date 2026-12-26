@@ -3009,7 +3009,7 @@
     "title": "The IOM/CMARN-NAMAN Africa Climate Mobility Academy 2027 for Early-Career African Researchers (Moshi, Tanzania)",
     "deadline": "2027-01-02",
     "first_seen": "2026-12-22T14:16:50.293769+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-africa-centre-for-energy-policy-acep-next-generation-resource-governance-leaders-program-cohort-12": {
     "title": "The Africa Centre for Energy Policy (ACEP) Next Generation Resource Governance Leaders Program Cohort 12 for young Africans (Fully Funded to Accra)",
@@ -3183,6 +3183,12 @@
     "title": "Ida B. Wells Society Investigative Reporting Internship Program 2027",
     "deadline": "2027-01-04",
     "first_seen": "2026-12-25T06:20:50.485046+00:00",
+    "reminder_sent": false
+  },
+  "https://incursion-of-coders-hackathon-hour.devfolio.co": {
+    "title": "Incursion of Coders -Hackathon (8 Hour)",
+    "deadline": null,
+    "first_seen": "2026-12-26T06:08:23.446630+00:00",
     "reminder_sent": false
   }
 }
