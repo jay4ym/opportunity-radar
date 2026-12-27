@@ -3214,5 +3214,17 @@
     "deadline": null,
     "first_seen": "2026-12-26T21:59:23.305739+00:00",
     "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/2027-icfj-one-michael-elliott-award-for-excellence-in-african-storytelling": {
+    "title": "2027 ICFJ/ONE Michael Elliott Award for Excellence in African Storytelling (US$5,000 cash prize & professional development program at The Economist’s HQ in London, UK).",
+    "deadline": "2027-01-08",
+    "first_seen": "2026-12-27T22:25:33.645543+00:00",
+    "reminder_sent": false
+  },
+  "https://horizonfest2027.devfolio.co": {
+    "title": "HorizonFest 2027",
+    "deadline": null,
+    "first_seen": "2026-12-27T22:25:33.816070+00:00",
+    "reminder_sent": false
   }
 }
