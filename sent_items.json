@@ -3244,5 +3244,41 @@
     "deadline": null,
     "first_seen": "2026-12-28T06:52:42.015219+00:00",
     "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/28/west-africa-regional-public-health-emergency-management-intermediate-training-2027": {
+    "title": "West Africa Regional Public Health Emergency Management (PHEM) Intermediate Training 2027",
+    "deadline": "2027-01-31",
+    "first_seen": "2026-12-28T22:38:10.952436+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/28/bipoc-mentorship-program-2027": {
+    "title": "National Media Awards Foundation BIPOC Mentorship Program 2027",
+    "deadline": "2027-01-04",
+    "first_seen": "2026-12-28T22:38:11.218004+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/28/k-12-formative-education-grant-competition-2027": {
+    "title": "K-12 Formative Education Grant Competition 2027 (up to $40,000 in grants)",
+    "deadline": "2027-01-10",
+    "first_seen": "2026-12-28T22:38:11.433449+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/28/pheprr-fellowship-program-2027": {
+    "title": "Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027",
+    "deadline": "2027-01-31",
+    "first_seen": "2026-12-28T22:38:11.634465+00:00",
+    "reminder_sent": false
+  },
+  "https://opportunitydesk.org/2026/12/28/michael-elliott-award-for-excellence-in-african-storytelling-2027": {
+    "title": "Michael Elliott Award for Excellence in African Storytelling 2027 ($5,000 cash prize)",
+    "deadline": "2027-01-08",
+    "first_seen": "2026-12-28T22:38:11.866111+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-renaissance-africa-energy-internship-programme-2027": {
+    "title": "The Renaissance Africa Energy Internship Programme 2027 for young Nigerian students.",
+    "deadline": "2027-01-17",
+    "first_seen": "2026-12-28T22:38:12.094631+00:00",
+    "reminder_sent": false
   }
 }
