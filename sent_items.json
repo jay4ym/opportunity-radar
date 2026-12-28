@@ -1095,7 +1095,7 @@
     "title": "The Africa–EU Space Partnership Programme (AESPP) Business Innovation Programme for African-registered EO businesses (€20,000 in milestone-based funding)",
     "deadline": "2027-01-04",
     "first_seen": "2026-11-22T07:00:55.867647+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://touch-some-grass.devfolio.co": {
     "title": "Touch Some Grass",
@@ -2271,7 +2271,7 @@
     "title": "Society of Audiovisual Authors EU Public Affairs and Communication Internship 2027",
     "deadline": "2027-01-04",
     "first_seen": "2026-12-09T11:37:57.145508+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/12/09/joseph-p-kennedy-jr-foundation-public-policy-fellowship-2027": {
     "title": "Joseph P. Kennedy, Jr. Foundation Public Policy Fellowship 2027",
@@ -2289,7 +2289,7 @@
     "title": "King Center on Global Development Predoctoral Research Fellows Program 2027-2028",
     "deadline": "2027-01-04",
     "first_seen": "2026-12-09T11:37:57.567732+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-unesco-young-voices-anthology-initiative-2027-for-young-writers-and-creators-worldwide": {
     "title": "The UNESCO Young Voices Anthology initiative 2027 for young writers and creators worldwide.",
@@ -2577,7 +2577,7 @@
     "title": "MIT Climate & Energy Prize 2027 ($100,000+ in prize money)",
     "deadline": "2027-01-04",
     "first_seen": "2026-12-15T14:05:25.166709+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/12/15/eth4d-faculty-exchange-visiting-scientist-grant-2027": {
     "title": "ETH for Development (ETH4D) Faculty Exchange Visiting Scientist Grant 2027 (up to 10,000 CHF)",
@@ -2685,7 +2685,7 @@
     "title": "Instituut Gak Fellowship at NIAS 2027-2028 (Stipend available)",
     "deadline": "2027-01-04",
     "first_seen": "2026-12-16T08:41:21.357712+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/12/16/claude-corps-2027": {
     "title": "Apply for the Claude Corps 2027 ($85,000 salary)",
@@ -2715,7 +2715,7 @@
     "title": "Indigenous Youth Biodiversity Workshop 2027",
     "deadline": "2027-01-04",
     "first_seen": "2026-12-16T08:41:22.701060+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/12/16/gcsp-prize-for-transformative-futures-in-peace-and-security-2027": {
     "title": "GCSP Prize for Transformative Futures in Peace and Security 2027",
@@ -2775,7 +2775,7 @@
     "title": "Vital Voices (VV) Visionaries Program 2027",
     "deadline": "2027-01-04",
     "first_seen": "2026-12-17T06:02:31.509885+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/12/17/irts-summer-fellowship-program-2027": {
     "title": "IRTS Summer Fellowship Program 2027 (Funded to NYC)",
@@ -2823,7 +2823,7 @@
     "title": "The Vital Voices (VV) Visionaries Program 2027 for Women Social Impact Leaders Worldwide.",
     "deadline": "2027-01-04",
     "first_seen": "2026-12-17T13:23:22.101418+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-ellen-johnson-sirleaf-ejs-center-amujae-initiative-2027-for-emerging-african-women-public-leaders": {
     "title": "The Ellen Johnson Sirleaf (EJS) Center Amujae Initiative 2027 for Emerging African Women Public Leaders.",
@@ -3165,7 +3165,7 @@
     "title": "Women & Girls Accelerator Program (W-GAP) 2027",
     "deadline": "2027-01-04",
     "first_seen": "2026-12-25T06:20:50.012739+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://opportunitydesk.org/2026/12/25/british-council-language-assistants-programme-2027-2028": {
     "title": "British Council Language Assistants Programme 2027-2028",
@@ -3183,7 +3183,7 @@
     "title": "Ida B. Wells Society Investigative Reporting Internship Program 2027",
     "deadline": "2027-01-04",
     "first_seen": "2026-12-25T06:20:50.485046+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://incursion-of-coders-hackathon-hour.devfolio.co": {
     "title": "Incursion of Coders -Hackathon (8 Hour)",
@@ -3225,6 +3225,24 @@
     "title": "HorizonFest 2027",
     "deadline": null,
     "first_seen": "2026-12-27T22:25:33.816070+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/top-10-scholarships-in-belgium-for-international-students": {
+    "title": "Top 10 Scholarships in Belgium for International Students",
+    "deadline": null,
+    "first_seen": "2026-12-28T06:52:41.728592+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/holland-scholarship-for-non-eu-international-students": {
+    "title": "NL Scholarship for Non-EEA International Students",
+    "deadline": null,
+    "first_seen": "2026-12-28T06:52:41.866281+00:00",
+    "reminder_sent": false
+  },
+  "https://www.scholars4dev.com/kut-phd-scholarships-in-engineering-for-international-students": {
+    "title": "KUT PhD Scholarships in Engineering for International Students",
+    "deadline": null,
+    "first_seen": "2026-12-28T06:52:42.015219+00:00",
     "reminder_sent": false
   }
 }
