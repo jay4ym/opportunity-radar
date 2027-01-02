@@ -87,7 +87,7 @@
     "title": "Knight Science Journalism Academic-Year Fellowship at MIT 2027/2028 for Science Journalists worldwide ($USD $87,500 Stipend)",
     "deadline": "2027-01-09",
     "first_seen": "2026-11-18T18:57:22.025330+00:00",
-    "reminder_sent": false
+    "reminder_sent": true
   },
   "https://www.opportunitiesforafricans.com/the-west-african-health-organisation-waho-2026-2027-doctoral-and-masters-scholarships-in-public-health": {
     "title": "The West African Health Organisation (WAHO) 2026/2027 Doctoral and Master’s Scholarships in Public Health.",
@@ -3573,6 +3573,12 @@
     "title": "20 Hot Job Opportunities Across Various Sectors Currently Open – December 31, 2026",
     "deadline": null,
     "first_seen": "2027-01-01T19:59:04.334195+00:00",
+    "reminder_sent": false
+  },
+  "https://www.opportunitiesforafricans.com/the-tony-elumelu-foundation-entrepreneurship-programme-teep-2027": {
+    "title": "The Tony Elumelu Foundation Entrepreneurship Programme (TEEP) 2027 for young African Entrepreneurs. ($5,000 in Seed Capital)",
+    "deadline": "2027-03-01",
+    "first_seen": "2027-01-02T06:40:10.636822+00:00",
     "reminder_sent": false
   }
 }
